@@ -1,0 +1,7 @@
+{
+    "kapasitas": 50,
+    "tarif": {
+        "Motor": 2000,
+        "Mobil": 10000
+    }
+}

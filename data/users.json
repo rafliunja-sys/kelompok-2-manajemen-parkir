@@ -1,0 +1,38 @@
+[
+    {
+        "user_id": "U0001",
+        "username": "Admin123",
+        "password_hash": "bbaaa7a5b57fb9c6836ed8a65bf8f8a014ac0b1fedd09d2822eab461d7504abe",
+        "salt": "822e925b1b4f79358130f7849b092b23",
+        "role": "admin",
+        "aktif": true,
+        "dibuat_pada": "2026-12-14T14:17:50"
+    },
+    {
+        "user_id": "U0002",
+        "username": "Pengguna123",
+        "password_hash": "42d841af4cfec5b9a080897b6089833f8f9d3c4c35f47c54a42d06e466372c34",
+        "salt": "a19e5106777403d7238d1042f4740800",
+        "role": "pengguna",
+        "aktif": true,
+        "dibuat_pada": "2026-12-14T14:24:35"
+    },
+    {
+        "user_id": "U0003",
+        "username": "Rafli123",
+        "password_hash": "b1685db3ea5c308b9157b22ff8288e324f3a6c423551ec0016a046c675155bb0",
+        "salt": "25d87ed369fc8fc423f5619d1a48d6c8",
+        "role": "pengguna",
+        "aktif": true,
+        "dibuat_pada": "2026-12-14T14:48:47"
+    },
+    {
+        "user_id": "U0004",
+        "username": "Pascal123",
+        "password_hash": "e4e9336e4b372e82a68803cc3e061078bac2912d2131b1f6a74c333685e8e7b8",
+        "salt": "3f1a8d8a9d72b4d621d1115996408012",
+        "role": "pengguna",
+        "aktif": false,
+        "dibuat_pada": "2026-12-14T14:54:59"
+    }
+]
