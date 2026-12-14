@@ -1,6 +1,20 @@
-# Sistem Manajemen Parkir — PBO Kelompok 2
+## SISTEM MANAJEMEN PARKIR
+Proyek Akhir Pemrograman Berorientasi Objek (PBO) - Kelompok 2 Manajemen Parkir
 
-Aplikasi CLI Python untuk mengelola transaksi parkir dengan dua role: **Admin** dan **Pengguna**. Kedua role menggunakan satu halaman login. Setelah autentikasi, sistem mengarahkan akun ke dashboard sesuai role.
+## Identitas Anggota Kelompok :
+1. Cindy Seftianingsih (F1E325006)
+2. Ello Bagas Wicaksono (F1E325015)
+3. Rafli Rahmat (F1E325062)
+4. Pascal Touriqe Alkhoiri (F1E325067)
+
+## Deskripsi Aplikasi
+Aplikasi CLI Python untuk mengelola transaksi parkir dengan dua role: Admin dan Pengguna. Kedua role menggunakan satu halaman login. Setelah autentikasi, sistem mengarahkan akun ke dashboard sesuai role.
+
+## Teknologi yang Digunakan
+- Python
+- Object-Oriented Programming (OOP)
+- JSON
+- Rich (untuk tampilan CLI)
 
 ## Autentikasi dan role
 - Saat pertama kali dijalankan, aplikasi meminta pembuatan akun Admin awal. Tidak ada password bawaan.
